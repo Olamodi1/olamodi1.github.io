@@ -558,6 +558,92 @@
         </div>
       </div>
 
+
+      <div class="proj-row reveal">
+        <div class="proj-left">
+          <div class="proj-tags-row"><span class="ptag active">CI/CD</span><span class="ptag">GitHub Actions</span><span class="ptag">Azure DevOps</span></div>
+          <div class="proj-date">&bull; Dec 2026 &middot; In Progress</div>
+          <div class="proj-title">Enterprise CI/CD<br><em>Platform</em></div>
+          <div class="proj-desc">One .NET service built, tested and promoted DEV to TEST to PROD by both GitHub Actions and Azure Pipelines. Reusable workflows on Windows and Linux runners, artifacts named by commit SHA, run number and UTC timestamp with a SHA-256 manifest, environment approval gates, OIDC deploys to Azure with no stored secrets, and NuGet packages published to GitHub Packages and Azure Artifacts.</div>
+          <div class="proj-tech"><span class="tech-pill">GitHub Actions</span><span class="tech-pill">Azure Pipelines</span><span class="tech-pill">Self-hosted Runners</span><span class="tech-pill">OIDC</span><span class="tech-pill">NuGet</span><span class="tech-pill">CodeQL</span></div>
+          <a class="proj-link" href="https://github.com/Olamodi1" target="_blank" rel="noopener">Follow the Build on GitHub &rarr;</a> <!-- TODO: link repo when public -->
+        </div>
+        <div class="proj-right">
+          <div class="terminal-bar"><div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div></div>
+          <div class="terminal-body">
+            <div class="cmd">$ cat ROADMAP.md</div>
+            <div class="warn">01 Reusable build, win + linux ..... in progress</div>
+            <div class="out">02 Traceable artifacts + manifest .. upcoming</div>
+            <div class="out">03 Environments + OIDC deploy ..... upcoming</div>
+            <div class="out">04 Azure Pipelines multi-stage .... upcoming</div>
+            <div class="out">05 GitHub Packages + Artifacts .... upcoming</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-row reveal">
+        <div class="proj-left">
+          <div class="proj-tags-row"><span class="ptag active">Ansible</span><span class="ptag">Windows</span><span class="ptag">Linux</span></div>
+          <div class="proj-date">&bull; Dec 2026 &middot; In Progress</div>
+          <div class="proj-title">Ansible Hybrid<br><em>Fleet</em></div>
+          <div class="proj-desc">Ansible roles that manage a mixed Windows Server 2022, Rocky Linux 9 and Ubuntu fleet from one codebase: package management through dnf, apt and Chocolatey, a hardening baseline, local users, and GitHub Actions runners and Azure Pipelines agents provisioned as code. Linted and tested with Molecule on every PR, check mode on PR and apply on merge behind an approval.</div>
+          <div class="proj-tech"><span class="tech-pill">Ansible</span><span class="tech-pill">WinRM</span><span class="tech-pill">Chocolatey</span><span class="tech-pill">Molecule</span><span class="tech-pill">Ansible Vault</span><span class="tech-pill">Rocky Linux</span></div>
+          <a class="proj-link" href="https://github.com/Olamodi1" target="_blank" rel="noopener">Follow the Build on GitHub &rarr;</a> <!-- TODO: link repo when public -->
+        </div>
+        <div class="proj-right">
+          <div class="terminal-bar"><div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div></div>
+          <div class="terminal-body">
+            <div class="cmd">$ ansible-playbook playbooks/site.yml</div>
+            <div class="out">PLAY RECAP (run 2)</div>
+            <div class="warn">target: changed=0 on every host</div>
+            <br>
+            <div class="cmd">$ ansible-playbook playbooks/runners.yml</div>
+            <div class="out">gh_runner + ado_agent roles ...... upcoming</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-row reveal">
+        <div class="proj-left">
+          <div class="proj-tags-row"><span class="ptag active">GHES</span><span class="ptag">Governance</span><span class="ptag">PowerShell</span></div>
+          <div class="proj-date">&bull; Planned &middot; Jan 2027</div>
+          <div class="proj-title">GitHub Enterprise Server<br><em>Admin Toolkit</em></div>
+          <div class="proj-desc">A GitHub Enterprise Server appliance on Azure run end to end: management console, Actions backed by Azure Blob storage, backup-utils, and an upgrade under maintenance mode. Governed by a PowerShell module that manages orgs, teams, repos, rulesets and runner groups as code, with audit log export and dormant-user reporting.</div>
+          <div class="proj-tech"><span class="tech-pill">GitHub Enterprise Server</span><span class="tech-pill">PowerShell 7</span><span class="tech-pill">REST API</span><span class="tech-pill">Pester</span><span class="tech-pill">backup-utils</span><span class="tech-pill">Azure</span></div>
+          <a class="proj-link" href="https://github.com/Olamodi1" target="_blank" rel="noopener">Follow the Build on GitHub &rarr;</a> <!-- TODO: link repo when public -->
+        </div>
+        <div class="proj-right">
+          <div class="terminal-bar"><div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div></div>
+          <div class="terminal-body">
+            <div class="cmd">PS&gt; Import-Module ./module/GhesAdmin</div>
+            <div class="cmd">PS&gt; New-GhesOrgFromConfig -Path config/org.yml</div>
+            <div class="out">repos-as-code, rulesets, runner groups</div>
+            <br>
+            <div class="cmd">$ ghe-backup</div>
+            <div class="out">runbooks: install, backup, upgrade ... upcoming</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-row reveal">
+        <div class="proj-left">
+          <div class="proj-tags-row"><span class="ptag active">Migration</span><span class="ptag">Azure DevOps</span><span class="ptag">GitHub</span></div>
+          <div class="proj-date">&bull; Planned &middot; Jan 2027</div>
+          <div class="proj-title">Azure DevOps to<br><em>GitHub Migration Lab</em></div>
+          <div class="proj-desc">An Azure DevOps project with YAML and classic pipelines migrated to GitHub using GitHub Actions Importer audit, dry run and migrate. Includes the ADO-to-GitHub concept mapping, a cutover checklist, a rollback plan, and every item that had to be rebuilt by hand (gates, approvals, secrets).</div>
+          <div class="proj-tech"><span class="tech-pill">Azure DevOps</span><span class="tech-pill">GitHub Actions Importer</span><span class="tech-pill">gh CLI</span><span class="tech-pill">Docker</span><span class="tech-pill">Git</span></div>
+          <a class="proj-link" href="https://github.com/Olamodi1" target="_blank" rel="noopener">Follow the Build on GitHub &rarr;</a> <!-- TODO: link repo when public -->
+        </div>
+        <div class="proj-right">
+          <div class="terminal-bar"><div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div></div>
+          <div class="terminal-body">
+            <div class="cmd">$ gh extension install github/gh-actions-importer</div>
+            <div class="cmd">$ gh actions-importer audit azure-devops --output-dir tmp/audit</div>
+            <div class="out">audit_summary.md ............... upcoming</div>
+            <div class="out">dry-run, migrate, cutover ...... upcoming</div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
